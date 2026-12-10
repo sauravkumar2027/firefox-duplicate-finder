@@ -1,0 +1,90 @@
+{
+  "reports": 24824,
+  "test_start_utc": "2024-01-31T22:27:41+00:00",
+  "evaluated_queries": 503,
+  "excluded_linked_queries": 557,
+  "methods": {
+    "TF-IDF": {
+      "hit_at_5": 0.3101391650099404,
+      "recall_at_5": 0.3091451292246521
+    },
+    "MiniLM": {
+      "hit_at_5": 0.4194831013916501,
+      "recall_at_5": 0.41749502982107356
+    }
+  },
+  "examples": [
+    {
+      "query": "1877978",
+      "title": "Hovering a tab in a background window still opens a preview and pulls the window to the foreground",
+      "winner": "TF-IDF",
+      "expected": [
+        "1875831"
+      ],
+      "returned": {
+        "TF-IDF": [
+          "1875831",
+          "1751807",
+          "1875553",
+          "1841064",
+          "1848945"
+        ],
+        "MiniLM": [
+          "1875553",
+          "1664583",
+          "1700686",
+          "1700681",
+          "1789023"
+        ]
+      }
+    },
+    {
+      "query": "1878515",
+      "title": "Space to the left of the Recent Browsing Button when window is not maximized",
+      "winner": "MiniLM",
+      "expected": [
+        "1861612"
+      ],
+      "returned": {
+        "TF-IDF": [
+          "1638883",
+          "1650673",
+          "1788045",
+          "1683224",
+          "1696465"
+        ],
+        "MiniLM": [
+          "1788045",
+          "1861612",
+          "1650673",
+          "1700087",
+          "1765120"
+        ]
+      }
+    },
+    {
+      "query": "1879471",
+      "title": "Intermittent browser/components/firefoxview/tests/browser/browser_firefoxview_search_telemetry.js | single tracking bug",
+      "winner": "TF-IDF",
+      "expected": [
+        "1878746"
+      ],
+      "returned": {
+        "TF-IDF": [
+          "1799582",
+          "1695415",
+          "1877594",
+          "1878746",
+          "1651339"
+        ],
+        "MiniLM": [
+          "1866667",
+          "1875321",
+          "1878120",
+          "1851479",
+          "1842811"
+        ]
+      }
+    }
+  ]
+}
