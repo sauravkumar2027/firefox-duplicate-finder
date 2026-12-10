@@ -1,5 +1,7 @@
 # Firefox Duplicate Finder
 
+[Try the live Streamlit demo](https://firefox-duplicate-finder.streamlit.app/)
+
 Paste a bug report into a Streamlit app and retrieve up to five related Firefox reports. Compare keyword search with semantic search on historical duplicate links.
 
 ## 1. Set up Python
